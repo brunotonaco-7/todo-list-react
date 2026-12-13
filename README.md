@@ -33,7 +33,7 @@ Make sure you have [Node.js](https://nodejs.org/) and npm installed.
 Clone the repository:
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone <https://github.com/brunotonaco-7/todo-list-react.git>
 ```
 
 Navigate to the project folder:
@@ -55,6 +55,10 @@ npm run dev
 ```
 
 Open the local URL displayed in your terminal.
+
+## Live Demo
+
+Try the application: https://brunotonaco-7.github.io/todo-list-react/
 
 ## Production Build
 
